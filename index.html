@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HardDev Studios — Unity tools and indie games</title>
+<meta name="description" content="HardDev Studios is a small independent studio making Unity editor tools and the indie game Astro B.">
+<link rel="icon" href="logo_square.png">
+<style>
+  :root { --bg:#1F232B; --panel:#272C36; --line:#363C48; --text:#ECEAE4; --muted:#A3A8B3; --amber:#FFB020; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.6 "Segoe UI", system-ui, -apple-system, Roboto, sans-serif; }
+  a { color:var(--amber); }
+  .wrap { max-width:980px; margin:0 auto; padding:0 24px; }
+  header { border-bottom:1px solid var(--line); }
+  header .wrap { display:flex; align-items:center; justify-content:space-between; height:72px; }
+  header img { height:44px; }
+  nav a { color:var(--muted); text-decoration:none; margin-left:24px; font-size:15px; }
+  nav a:hover { color:var(--text); }
+  .hero { padding:72px 0 48px; }
+  .hero img { width:100%; max-width:640px; display:block; }
+  .hero p { color:var(--muted); font-size:19px; max-width:640px; margin-top:24px; }
+  h2 { font-size:26px; margin:56px 0 20px; letter-spacing:.5px; }
+  h2::before { content:""; display:inline-block; width:10px; height:22px; background:var(--amber); margin-right:12px; vertical-align:-3px; }
+  .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:20px; }
+  .card { background:var(--panel); border:1px solid var(--line); border-radius:6px; padding:24px; }
+  .card h3 { margin:0 0 6px; font-size:20px; }
+  .card .tag { color:var(--amber); font-size:13px; text-transform:uppercase; letter-spacing:1px; }
+  .card p { color:var(--muted); margin:10px 0 0; }
+  .contact { background:var(--panel); border:1px solid var(--line); border-radius:6px; padding:28px; }
+  .contact dt { color:var(--muted); font-size:14px; margin-top:12px; }
+  .contact dd { margin:2px 0 0; font-size:18px; }
+  footer { border-top:1px solid var(--line); margin-top:72px; padding:24px 0 40px; color:var(--muted); font-size:14px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a href="#"><img src="logo_wide.png" alt="HardDev Studios"></a>
+    <nav><a href="#tools">Unity tools</a><a href="#games">Games</a><a href="#contact">Contact</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <img src="logo_wide.png" alt="HardDev Studios logo">
+    <p>HardDev Studios is a small independent studio. We build the editor tools we need for our own game, and publish the ones that are useful to other Unity developers.</p>
+  </section>
+
+  <section id="tools">
+    <h2>Unity tools</h2>
+    <div class="cards">
+      <div class="card">
+        <div class="tag">Unity Asset Store</div>
+        <h3>Scene QA — Level Validator</h3>
+        <p>Finds z-fighting, floating objects, gaps, light leaks, duplicates and broken references in a scene, and shows each problem in the Scene view with one click.</p>
+      </div>
+      <div class="card">
+        <div class="tag">Unity Asset Store</div>
+        <h3>Story Nodes — AI-ready Story Graph</h3>
+        <p>Branching dialogue kept as plain Markdown that writers and AI agents can edit, with a node graph editor, a validator and a runtime player.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="games">
+    <h2>Games</h2>
+    <div class="cards">
+      <div class="card">
+        <div class="tag">In development</div>
+        <h3>Astro B</h3>
+        <p>A first-person sci-fi story game with dark humour, set on a private refuelling station in deep space.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="contact">
+      <p>Questions about our tools, bug reports and support requests are welcome. We usually answer within two working days.</p>
+      <dl>
+        <dt>Support and business</dt>
+        <dd><a href="mailto:gleblarionov46@gmail.com">gleblarionov46@gmail.com</a></dd>
+        <dt>Unity Asset Store</dt>
+        <dd><a href="https://assetstore.unity.com/publishers/169358">HardDev Studios publisher page</a></dd>
+      </dl>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 HardDev Studios. Unity is a trademark of Unity Technologies; this site is not affiliated with Unity Technologies.</div>
+</footer>
+</body>
+</html>
